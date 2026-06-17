@@ -1,0 +1,7 @@
+flask
+requests
+pillow
+urllib3
+pyTelegramBotAPI
+httpx
+asyncio
